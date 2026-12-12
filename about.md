@@ -43,7 +43,7 @@ Santulator wouldn't be possible without the amazing work of others on some great
 
 [JavaFX]:https://openjfx.io/
 [ControlsFX]:https://github.com/controlsfx/controlsfx
-[Gluon Ignite]:http://gluonhq.com/labs/ignite/
+[Gluon Ignite]:https://github.com/gluonhq/ignite
 [Guice]:https://github.com/google/guice
 [TestFX]:https://github.com/TestFX/TestFX
 [OpenPDF]:https://github.com/LibrePDF/OpenPDF
