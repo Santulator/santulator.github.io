@@ -25,21 +25,21 @@ In no time at all you can download and install Santulator.  All the information 
 
 ## Your First Secret Santa Draw
 
-Let's run through a simple secret Santa draw.  Albert, Beryl, Carla and David work together.  To begin we add each name to the first column of the draw table.  A row in the table represents a participant in the draw.  You can see the little person icon next to each person's name.  Once you've added someone's name, click the plus icon or just press return on a name to move on to the next person.
+Let's run through a simple Secret Santa draw.  Albert, Beryl, Carla and David work together.  To begin we add each name to the first column of the draw table.  A row in the table represents a participant in the draw.  You can see the little person icon next to each person's name.  Once you've added someone's name, click the plus icon or just press return on a name to move on to the next person.
 
 ![Santulator add participants](/assets/Santulator-Add-Participants-1.gif){: .center-image }
 
-Now we give the draw a title and just for fun we'll add the top-secret password "surprise”.
+Now we give the draw a title and just for fun we'll add the top-secret password "surprise".
 
 ![Santulator draw title](/assets/Santulator-Draw-Title-1.gif){: .center-image }
 
-Let's get Santulator to do it's magic.  Press the "Run the Draw” button.  This opens up a simple 3-stage wizard.
-![Santulator draw title](/assets/Santulator-Draw-Wizard-1.gif){: .center-image }
-Pressing "Start the Draw” will shuffle the participants and make sure that everyone has someone different to buy a present for.  The "Next” button takes you to the second stage of the wizard.  Here you can press "Save Draw Results” to choose the directory on your computer where you would like to store the PDF files.  When this is done, press "Next” to move on to the third and final stage of the wizard.  All that remains is to collect the results of the draw.  When you press "Open Draw Results” you will see the folder with a set of files, one for each participant in the draw.
+Let's get Santulator to do its magic.  Press the "Run the Draw" button.  This opens up a simple 3-stage wizard.
+![Santulator draw wizard](/assets/Santulator-Draw-Wizard-1.gif){: .center-image }
+Pressing "Start the Draw" will shuffle the participants and make sure that everyone has someone different to buy a present for.  The "Next" button takes you to the second stage of the wizard.  Here you can press "Save Draw Results" to choose the directory on your computer where you would like to store the PDF files.  When this is done, press "Next" to move on to the third and final stage of the wizard.  All that remains is to collect the results of the draw.  When you press "Open Draw Results" you will see the folder with a set of files, one for each participant in the draw.
 
 ## Adding Exclusions
 
-Sometimes you need to make sure that certain people are excluded from giving presents to certain other people.  The most common reason to do this is for a family Secret Santa draw.  Auntie Joan and Uncle John are married and will be buying one another presents anyway so you need to make sure they don't get each other in the draw.  To do this, go to the row for Joan and add John as a name in the list of exclusions on the right hand side.  Do the same for John, adding Joan's name to the exclusions for her.
+Sometimes you need to make sure that certain people are excluded from giving presents to certain other people.  The most common reason to do this is for a family Secret Santa draw.  Auntie Joan and Uncle John are married and will be buying one another presents anyway so you need to make sure they don't get each other in the draw.  To do this, go to the row for Joan and add John as a name in the list of exclusions on the right-hand side.  Do the same for John, adding Joan's name to the exclusions for her.
 
 ![Santulator exclusions](/assets/Santulator-Exclusions-1.gif){: .center-image }
 
@@ -57,7 +57,7 @@ Once this is done we can decide if we want to set the draw name and add a secret
 
 ## Saving and Loading Your Session
 
-If you need to run the same draw with the same people each year, you might like to save your session to avoid typing all the names in next time round.  If you press the "Save” button (or alternatively use one of the corresponding menu items) you can store the details of the draw setup in a `.santa` file.  These `.santa` files contain everything from the draw table (the names of participants, their roles and any exclusions) along with the name of the draw and the secret password, if you have set one.  Having saved the session you can reopen it at any time using the "Open" button or the corresponding menu item.  Note that `.santa` files just contain the draw setup but not the actual draw results.  The draw results are created each time you press "Run the Draw” to open the draw wizard and are saved as PDF files.
+If you need to run the same draw with the same people each year, you might like to save your session to avoid typing all the names in next time round.  If you press the "Save" button (or alternatively use one of the corresponding menu items) you can store the details of the draw setup in a `.santa` file.  These `.santa` files contain everything from the draw table (the names of participants, their roles and any exclusions) along with the name of the draw and the secret password, if you have set one.  Having saved the session you can reopen it at any time using the "Open" button or the corresponding menu item.  Note that `.santa` files just contain the draw setup but not the actual draw results.  The draw results are created each time you press "Run the Draw" to open the draw wizard and are saved as PDF files.
 
 ## News and Announcements
 

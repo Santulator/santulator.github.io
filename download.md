@@ -16,7 +16,7 @@ Santulator is available for Mac, Linux and Windows.
 
 You can download the latest version of Santulator for the Mac here: [Santulator-{{site.release_version}}.dmg](https://github.com/Santulator/Santulator/releases/download/{{site.release_version}}/Santulator-{{site.release_version}}.dmg)
 
-Double click the file and in the window that opens, drag the `Santulator.app` file into the `Applications` folder.  You should be able to launch it like any other Mac application.
+Double-click the file and in the window that opens, drag the `Santulator.app` file into the `Applications` folder.  You should be able to launch it like any other Mac application.
 
 # Linux
 
@@ -34,7 +34,7 @@ Santulator will now run like any other Linux desktop application.
 
 If you'd like to try Santulator on Windows, you can find the installer here: [Santulator-{{site.release_version}}.exe](https://github.com/Santulator/Santulator/releases/download/{{site.release_version}}/Santulator-{{site.release_version}}.exe).
 
-Double click on the file and you will be taken through the process of installing Santulator on your PC.
+Double-click the file and you will be taken through the process of installing Santulator on your PC.
 
 # What to Do Now
 
