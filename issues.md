@@ -30,10 +30,10 @@ The `system.log` file contains information that can help to find out what Santul
 
 | Operating System   | Directory                                |
 |--------------------|------------------------------------------|
-| Apple OSX:         | ``~/Library/Logs/Santulator/system.log`` |
+| macOS:             | ``~/Library/Logs/Santulator/system.log`` |
 | Microsoft Windows: | ``%APPDATA%\Santulator\logs\system.log`` |
 | Linux:             | ``~/.Santulator/logs/system.log``        |
 
 # Fixing Problems
 
-Santulator is Open Source Software and the project welcomes code contributions.  If you can fix the problem yourself, please send a [GitHub Pull Request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests).
+Santulator is Open Source Software and the project welcomes code contributions.  If you can fix the problem yourself, please send a [GitHub Pull Request](https://docs.github.com/en/pull-requests/reference/pull-requests).
